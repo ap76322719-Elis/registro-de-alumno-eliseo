@@ -1,0 +1,9 @@
+<?php
+$a = 10;
+$b = 20;
+$a = $a + $b;
+$b = $a - $b;
+$a = $a - $b;
+
+echo "Ahora A vale: " . $a . " y B vale: " . $b;
+?>  
